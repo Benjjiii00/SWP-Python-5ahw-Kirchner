@@ -28,13 +28,13 @@ def erstelle_kartenspiel() -> list[Karte]:
 
 
 def ziehe_hand(kartenspiel: list[Karte]) -> Hand:
-    # Zieht 5 verschiedene Karten zufaellig.
+    # Zieht 5 verschiedene Karten zufällig.
     return random.sample(kartenspiel, 5)
 
 
 
 def hole_werte(hand: Hand) -> list[int]:
-    #Gibt die Kartenwerte sortiert zurueck, z.B. [3, 5, 5, 9, 14]
+    #Gibt die Kartenwerte sortiert zurück, z.B. [3, 5, 5, 9, 14]
     return sorted(karte[0] for karte in hand)
 
 
